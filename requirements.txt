@@ -1,0 +1,7 @@
+streamlit
+numpy
+plotly
+scipy
+matplotlib
+concreteproperties
+sectionproperties
